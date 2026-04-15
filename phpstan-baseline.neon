@@ -1,0 +1,13 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^If condition is always false\.$#'
+			identifier: if.alwaysFalse
+			count: 1
+			path: ime-ready-taxonomy.php
+
+		-
+			message: '#^Parameter \#2 \$callback of function add_action expects callable\(\)\: mixed, ''_irt_init'' given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ime-ready-taxonomy.php
